@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Bliss Home Bakery</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+    body {
+        display: flex;
+        min-height: 100vh;
+        background-color: #fffaf5;
+    }
+    /* Sidebar */
+    nav {
+        width: 250px;
+        background: #ffb6b9;
+        padding-top: 20px;
+        box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+    nav h2 {
+        text-align: center;
+        color: red;
+        margin-bottom: 20px;
+    }
+    nav a {
+        display: block;
+        padding: 15px 20px;
+        color:white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: background 0.3s;
+    }
+    nav a:hover {
+        background: #ff9295;
+    }
+    /* Main content */
+    main {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+    }
+    .home {
+        background: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fdessert&psig=AOvVaw2xNBVCx7KZvev3hRb3oHrD&ust=1754921055428000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJi7h9m0gI8DFQAAAAAdAAAAABAE') no-repeat center/cover;
+        color: pink;
+        text-align: center;
+        padding: 80px 20px;
+        border-radius: 10px;
+    }
+    .home h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+    .card-content {
+        padding: 15px;
+    }
+    .card-content h3 {
+        margin-bottom: 5px;
+        font-size: 1.2rem;
+    }
+    .card-content p {
+        margin: 4px 0;
+        color: #666;
+        font-size: 0.9rem;
+    }
+    .profile {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<nav>
+    <h2>Sweet Bliss</h2>
+    <a href="#home">🏠 Home</a>
+    <a href="#desserts">🍩 Desserts</a>
+    <a href="#cakes">🎂 Cakes</a>
+    <a href="#icecream">🍨 Ice Cream</a>
+    <a href="#wedding">💍 Wedding Cakes</a>
+    <a href="#birthday">🎉 Birthday Cakes</a>
+    <a href="#custom">✨ Customized Cakes</a>
+    <a href="#profile">📇 Profile</a>
+</nav>
+
+<!-- Main content -->
+<main>
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <h1>Welcome to Sweet Bliss</h1>
+        <p>Delicious homemade treats made with love ❤️</p>
+    </section>
+
+    <!-- Desserts -->
+    <section id="desserts">
+        <h2>Desserts</h2>
+        <div class="products">
+            <div class="card">
+                <img src="https://www.tasteandflavors.com/wp-content/uploads/2017/08/Chocolate-Mousse-Wide.jpg">
+                <div class="card-content">
+                    <h3>Chocolate Mousse</h3>
+                    <p>Price: ₹250</p>
+                    <p>Flavor: Dark Chocolate</p>
+                    <p>Rating: ⭐⭐⭐⭐☆</p>
+                    <p>Decoration: Cocoa Dust</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cakes -->
+    <section id="cakes">
+        <h2>Cakes</h2>
+        <div class="products">
+            <div class="card">
+                <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcc7WjPzDGyqOZ7ejkdlg9p9aOJN6pMCfZng&s"" alt="Vanilla Cake">
+                <div class="card-content">
+                    <h3>Vanilla Cake</h3>
+                    <p>Price: ₹500</p>
+                    <p>Flavor: Vanilla</p>
+                    <p>Rating: ⭐⭐⭐⭐⭐</p>
+                    <p>Decoration: Buttercream Frosting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ice Cream -->
+    <section id="icecream">
+        <h2>Ice Cream</h2>
+        <div class="products">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-pNGZakD3tOfh-G52UZ2r6H-F-tynMzSPzA&s" alt="Strawberry Ice Cream">
+                <div class="card-content">
+                    <h3>Strawberry Ice Cream</h3>
+                    <p>Price: ₹150</p>
+                    <p>Flavor: Strawberry</p>
+                    <p>Rating: ⭐⭐⭐⭐☆</p>
+                    <p>Decoration: Fresh Berries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding Cakes -->
+    <section id="wedding">
+        <h2>Wedding Cakes</h2>
+        <div class="products">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt5MNUY6okDE2YqykVdyDZdYbR93qyq3IFTw&s"3-Tier Wedding Cake">
+                <div class="card-content">
+                    <h3>3-Tier Wedding Cake</h3>
+                    <p>Price: ₹3500</p>
+                    <p>Flavor: Vanilla & Strawberry</p>
+                    <p>Rating: ⭐⭐⭐⭐⭐</p>
+                    <p>Decoration: Sugar Flowers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Cakes -->
+    <section id="birthday">
+        <h2>Birthday Cakes</h2>
+        <div class="products">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqY3iFEWbsY2RGS5XTAxwMha0wwdYTjvdnFA&s" alt="Chocolate Birthday Cake">
+                <div class="card-content">
+                    <h3>Chocolate Birthday Cake</h3>
+                    <p>Price: ₹800</p>
+                    <p>Flavor: Chocolate</p>
+                    <p>Rating: ⭐⭐⭐⭐⭐</p>
+                    <p>Decoration: Sprinkles & Candles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customized Cakes -->
+    <section id="custom">
+        <h2>Customized Cakes</h2>
+        <div class="products">
+            <div class="card">
+                <img src="data:image/jpeg;base64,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" alt="Customized Cake">
+                <div class="card-content">
+                    <h3>Custom Themed Cake</h3>
+                    <p>Price: ₹1200+</p>
+                    <p>Flavor: Choice</p>
+                    <p>Rating: ⭐⭐⭐⭐⭐</p>
+                    <p>Decoration: As Requested</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile">
+        <div class="profile">
+            <h2>Profile</h2>
+            <p><strong>Website Name:</strong> Sweet Bliss Home Bakery</p>
+            <p><strong>Owner Name:</strong> Priya Sharma</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Place:</strong> Chennai, Tamil Nadu</p>
+            <p><strong>Location:</strong> Near Marina Beach</p>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>
